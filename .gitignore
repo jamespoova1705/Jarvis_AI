@@ -1,0 +1,21 @@
+# Dependencies
+Frontend/node_modules/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Build output
+Frontend/dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Archives (source already extracted)
+Frontend/src.zip
+guidelines.zip
+
+# Environment
+.env
+.env.*
